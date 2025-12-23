@@ -2,7 +2,7 @@
 ```
 uv venv --python 3.13
 source .venv/bin/activate
-uv pip install vendor/pandas-2.3.3-cp314-cp314-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl --force-reinstall
+uv pip install vendor/pandas-2.3.3-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl --force-reinstall
 cargo run
 ```
 
